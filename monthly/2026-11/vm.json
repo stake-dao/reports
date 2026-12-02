@@ -1,0 +1,315 @@
+{
+  "type": "votemarket_fees",
+  "period": {
+    "start": "2026-11-01T00:00:00+01:00",
+    "end": "2026-11-30T23:59:59+01:00",
+    "month": "2026-11"
+  },
+  "generated_at": "2026-12-02T11:04:07.517021",
+  "totals": {
+    "total_usd": 34195.57
+  },
+  "chains": [
+    {
+      "chain": "Ethereum",
+      "chain_id": 1,
+      "total_usd": 34137.96,
+      "latest_tx": "0x85bb3d6c5eb246970040e38a49aa0fe5e38ec9891aabd8d793f45099a70037b2",
+      "tx_hashes": [
+        "0x1626851b56f1857db26897e04437d0439998901ccee4138ab3356319829e4697",
+        "0x4aa38f89814dec0a43125175f866df6f37012b45f6b09ae4aeb4854fcec9083a",
+        "0x5b3d3e0f924166b91789f868ac9ad0a6f1b4f4b34ba8373a6a7352a87370185d",
+        "0x83ad5bbe85d5433c86c151ee18f0801f841df270a9c50cec5d6c92033d6c5d31",
+        "0x85bb3d6c5eb246970040e38a49aa0fe5e38ec9891aabd8d793f45099a70037b2",
+        "0x87059fb13f47799929f0306210cb68f17e717fa29b69576fa16129f69a8ce551",
+        "0x9156fbabd08d0c4b6bdfd1f4bbc2d169118885878df8cc74e5c0e1382b2a50a7",
+        "0x9cc95e68e9b50a35875770c389a9503851ed00c9085962a83eef0abde9cca70b",
+        "0xb8c88439b9be6a787b9b4588e9c41ee17e528f48759f30be606ed1aa0cb76a76",
+        "0xed7af7f543e602b1c43ea50caaaf5901603e3f43040135ad1e178affd2fcf334",
+        "0xeead64079d9f0654489ca446980e2dbe0639240117d207470346c50fa5c02f2c"
+      ],
+      "tokens": [
+        {
+          "symbol": "USDC",
+          "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "amount": 11311.111318,
+          "usd_value": 11308.52,
+          "transfers": 4,
+          "platforms": {
+            "Balancer": 17.813024579917798,
+            "Curve": 82.15050079577078,
+            "FXN": 0.03647462431142658
+          }
+        },
+        {
+          "symbol": "DOLA",
+          "address": "0x865377367054516e17014ccded1e7d814edc9ce4",
+          "amount": 5715.03336335917,
+          "usd_value": 5690.9,
+          "transfers": 4,
+          "platforms": {
+            "Curve": 100.0
+          }
+        },
+        {
+          "symbol": "WFRAX",
+          "address": "0x04acaf8d2865c0714f79da09645c13fd2888977f",
+          "amount": 20620.34187868647,
+          "usd_value": 4206.78,
+          "transfers": 4,
+          "platforms": {
+            "Curve": 98.37811686256185,
+            "FXN": 3.687406804542973e-17,
+            "Pendle": 1.621883137438149
+          }
+        },
+        {
+          "symbol": "CRV",
+          "address": "0xd533a949740bb3306d119cc777fa900ba034cd52",
+          "amount": 18767.527032186088,
+          "usd_value": 3791.81,
+          "transfers": 3,
+          "platforms": {
+            "Curve": 100.0
+          }
+        },
+        {
+          "symbol": "YB",
+          "address": "0x01791f726b4103694969820be083196cc7c045ff",
+          "amount": 36651.66685372175,
+          "usd_value": 2001.03,
+          "transfers": 3,
+          "platforms": {
+            "Curve": 100.0
+          }
+        },
+        {
+          "symbol": "USDT",
+          "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "amount": 1787.319884,
+          "usd_value": 1785.68,
+          "transfers": 2,
+          "platforms": {
+            "Curve": 7.253291585802697,
+            "Pendle": 92.7467084141973
+          }
+        },
+        {
+          "symbol": "SPELL",
+          "address": "0x090185f2135308bad17527004364ebcc2d37e5f6",
+          "amount": 14244634.689384125,
+          "usd_value": 876.07,
+          "transfers": 2,
+          "platforms": {
+            "Curve": 100.0
+          }
+        },
+        {
+          "symbol": "ALCX",
+          "address": "0xdbdb4d16eda451d0503b854cf79d55697f90c8df",
+          "amount": 443.11437404137615,
+          "usd_value": 852.6,
+          "transfers": 3,
+          "platforms": {
+            "Curve": 97.9449453687039,
+            "FXN": 2.0550546312960996
+          }
+        },
+        {
+          "symbol": "USG",
+          "address": "0xb1c2db5d6ca03fce73dbd304d320bf76c55ae1b1",
+          "amount": 652.4102561311608,
+          "usd_value": 647.86,
+          "transfers": 3,
+          "platforms": {
+            "Curve": 100.0
+          }
+        },
+        {
+          "symbol": "SDT",
+          "address": "0x73968b9a57c6e53d41345fd57a6e6ae27d6cdb2f",
+          "amount": 7072.726017767313,
+          "usd_value": 586.59,
+          "transfers": 3,
+          "platforms": {
+            "Curve": 63.0832975762043,
+            "FXN": 31.11731771967861,
+            "Balancer": 5.713922105591976,
+            "Pendle": 0.08546259852511412
+          }
+        },
+        {
+          "symbol": "evaUSDT",
+          "address": "0x501ebf66d76a96d4fb26ccead42957653e16b8b8",
+          "amount": 523.998499,
+          "usd_value": 520.85,
+          "transfers": 1,
+          "platforms": {
+            "Curve": 100.0
+          }
+        },
+        {
+          "symbol": "evaUSDC",
+          "address": "0x741bd193b6b40f8703d2e116fd1965421f290f58",
+          "amount": 514.826036,
+          "usd_value": 513.25,
+          "transfers": 1,
+          "platforms": {
+            "Curve": 100.0
+          }
+        },
+        {
+          "symbol": "FXN",
+          "address": "0x365accfca291e7d3914637abf1f7635db165bb09",
+          "amount": 18.420168541875995,
+          "usd_value": 277.95,
+          "transfers": 3,
+          "platforms": {
+            "FXN": 100.0
+          }
+        },
+        {
+          "symbol": "CVX",
+          "address": "0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b",
+          "amount": 174.68683509576783,
+          "usd_value": 245.77,
+          "transfers": 3,
+          "platforms": {
+            "Curve": 100.0
+          }
+        },
+        {
+          "symbol": "SDEX",
+          "address": "0x5de8ab7e27f6e7a1fff3e5b337584aa43961beef",
+          "amount": 362680.50885509735,
+          "usd_value": 245.47,
+          "transfers": 1,
+          "platforms": {
+            "FXN": 86.18488276657429,
+            "Pendle": 13.815117233425713
+          }
+        },
+        {
+          "symbol": "avUSD",
+          "address": "0xf4c13d631450de6b12a19829e37c8e2826891dc4",
+          "amount": 220.34710591396905,
+          "usd_value": 220.02,
+          "transfers": 2,
+          "platforms": {
+            "Curve": 100.0
+          }
+        },
+        {
+          "symbol": "tBTC",
+          "address": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+          "amount": 0.002046669617826269,
+          "usd_value": 128.9,
+          "transfers": 1,
+          "platforms": {
+            "Curve": 100.0
+          }
+        },
+        {
+          "symbol": "crvUSD",
+          "address": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+          "amount": 127.85281589987535,
+          "usd_value": 127.42,
+          "transfers": 1,
+          "platforms": {
+            "Curve": 100.0
+          }
+        },
+        {
+          "symbol": "pmUSD",
+          "address": "0xc0c17dd08263c16f6b64e772fb9b723bf1344ddf",
+          "amount": 147.85671388614023,
+          "usd_value": 59.19,
+          "transfers": 1,
+          "platforms": {
+            "Curve": 100.0
+          }
+        },
+        {
+          "symbol": "OUSD",
+          "address": "0x2a8e1e676ec238d8a992307b495b45b3feaa5e86",
+          "amount": 51.35989131077027,
+          "usd_value": 51.3,
+          "transfers": 1,
+          "platforms": {
+            "Curve": 100.0
+          }
+        }
+      ]
+    },
+    {
+      "chain": "Base",
+      "chain_id": 8453,
+      "total_usd": 57.61,
+      "latest_tx": "0x20fa23562acfafc2369c37f1b95e9efaa4010ef083f796edf0818107642cc531",
+      "tx_hashes": [
+        "0x20fa23562acfafc2369c37f1b95e9efaa4010ef083f796edf0818107642cc531"
+      ],
+      "tokens": [
+        {
+          "symbol": "USDC",
+          "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "amount": 41.6365,
+          "usd_value": 41.63,
+          "transfers": 1,
+          "platforms": {
+            "Curve": 100.0
+          }
+        },
+        {
+          "symbol": "CRV",
+          "address": "0x8ee73c484a26e0a5df2ee2a4960b789967dd0415",
+          "amount": 60.76315939106201,
+          "usd_value": 15.98,
+          "transfers": 1,
+          "platforms": {}
+        }
+      ]
+    }
+  ],
+  "platform_distribution": [
+    {
+      "platform": "Curve",
+      "chains": [
+        "Base",
+        "Ethereum"
+      ],
+      "tokens": 28,
+      "transfers": 1760,
+      "usd_value": 29679.19
+    },
+    {
+      "platform": "Balancer",
+      "chains": [
+        "Ethereum"
+      ],
+      "tokens": 3,
+      "transfers": 19,
+      "usd_value": 2047.91
+    },
+    {
+      "platform": "Pendle",
+      "chains": [
+        "Arbitrum",
+        "Ethereum"
+      ],
+      "tokens": 11,
+      "transfers": 53,
+      "usd_value": 1758.8
+    },
+    {
+      "platform": "FXN",
+      "chains": [
+        "Ethereum"
+      ],
+      "tokens": 6,
+      "transfers": 117,
+      "usd_value": 693.68
+    }
+  ],
+  "fee_recipient": "0x175E94Ad5029e62Ef876d94eB15F822c8027E4c0"
+}
