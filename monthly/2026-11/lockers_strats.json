@@ -5,36 +5,36 @@
     "end": "2026-11-30T23:59:59+01:00",
     "month": "2026-11"
   },
-  "generated_at": "2026-12-01T22:01:29.665858",
+  "generated_at": "2026-12-03T14:01:26.299761",
   "totals": {
-    "total_usd": 32667.96,
-    "strategy_usd": 15949.44,
-    "locker_usd": 16344.91,
-    "total_strategy_l1_usd": 15100.77,
-    "total_strategy_l2_usd": 848.67
+    "total_usd": 23229.54,
+    "strategy_usd": 15930.62,
+    "locker_usd": 7298.92,
+    "total_strategy_l1_usd": 15075.95,
+    "total_strategy_l2_usd": 854.67
   },
   "tokens": [
     {
       "symbol": "CRV",
       "address": "0xd533a949740bb3306d119cc777fa900ba034cd52",
       "protocol": "Crv",
-      "amount": 85244.60056514975,
-      "usd_value": 15949.440767888324,
+      "amount": 84546.55413255838,
+      "usd_value": 15930.624662999999,
       "strategy_pct": 100.0,
       "locker_pct": 0.0,
       "strategy_sources": {
         "l1": {
-          "amount": 80708722176627780128848,
-          "usd": 15100.77
+          "amount": 80010675744036398128160,
+          "usd": 15075.95
         },
         "l2": {
           "amount": 4535878388521976004803,
-          "usd": 848.67,
+          "usd": 854.67,
           "chains": [
             {
               "chain": "Arbitrum",
               "amount": 4167091940296979874310,
-              "usd": 779.67,
+              "usd": 785.18,
               "txs": [
                 "0xb4e21d25d243ca09e9f566178d0de2ca6b8d6b7d0cc146b1a4ccd7cbab70f583",
                 "0x37497032b4bf2e77d41f058f5e832996fc1259886d950530ead7d2be36e43dba"
@@ -43,7 +43,7 @@
             {
               "chain": "Optimism",
               "amount": 368786448224996130493,
-              "usd": 69.0,
+              "usd": 69.49,
               "txs": [
                 "0xc6a84897c38e3d85fc4eb649adba92f99baf7289586fda7493ef145f36f97239"
               ]
@@ -53,20 +53,11 @@
       }
     },
     {
-      "symbol": "tBTC",
-      "address": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
-      "protocol": "YieldBasis",
-      "amount": 0.03043985665089591,
-      "usd_value": 7971.645182,
-      "strategy_pct": 0.0,
-      "locker_pct": 100.0
-    },
-    {
       "symbol": "crvUSD",
       "address": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
       "protocol": "Curve",
       "amount": 5020.568998915542,
-      "usd_value": 4991.333185911339,
+      "usd_value": 5005.53817,
       "strategy_pct": 0.0,
       "locker_pct": 100.0
     },
@@ -75,25 +66,16 @@
       "address": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
       "protocol": "f(x)",
       "amount": 0.6427972225774476,
-      "usd_value": 1397.007906665361,
+      "usd_value": 1400.4766585633452,
       "strategy_pct": 0.0,
       "locker_pct": 100.0
-    },
-    {
-      "symbol": "USDC",
-      "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
-      "protocol": "Balancer",
-      "amount": 1092.822113,
-      "usd_value": 1092.5932572641734,
-      "strategy_pct": 0,
-      "locker_pct": 100
     },
     {
       "symbol": "WETH",
       "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
       "protocol": "YieldBasis",
-      "amount": 0.3860234490046229,
-      "usd_value": 474.78013871082885,
+      "amount": 0.2591714493968682,
+      "usd_value": 475.3542998317725,
       "strategy_pct": 0.0,
       "locker_pct": 100.0
     },
@@ -101,10 +83,12 @@
       "symbol": "PENDLE (sPendle)",
       "address": "0x808507121b80c02388fad14726482e061b8da827",
       "protocol": "Pendle",
-      "amount": 381.9165417904043,
+      "amount": 254.61102786026956,
       "usd_value": 313.984296,
       "strategy_pct": 0,
-      "locker_pct": 100
+      "locker_pct": 100,
+      "amount_raw": "254611027860269554617",
+      "amount_scope": "treasury_principal"
     },
     {
       "symbol": "WBTC",
@@ -117,19 +101,10 @@
     }
   ],
   "usdc_txs": [
-    "0x71619ef9bdf83a2b180981c2ed026fef950f9c71ee96f733c3df0aba0831dc06",
-    "0x71619ef9bdf83a2b180981c2ed026fef950f9c71ee96f733c3df0aba0831dc06",
-    "0x71619ef9bdf83a2b180981c2ed026fef950f9c71ee96f733c3df0aba0831dc06",
-    "0x1731240c48b760ef685641e1f1817c508ab7d908579ab94bffa0c88e3169d7b2",
-    "0x1731240c48b760ef685641e1f1817c508ab7d908579ab94bffa0c88e3169d7b2",
     "0x1731240c48b760ef685641e1f1817c508ab7d908579ab94bffa0c88e3169d7b2",
     "0x1731240c48b760ef685641e1f1817c508ab7d908579ab94bffa0c88e3169d7b2",
     "0x1099101190546d60d1929f31b4db72b2d6d4563372fb6c52b7de69bdccff5d94",
     "0x1099101190546d60d1929f31b4db72b2d6d4563372fb6c52b7de69bdccff5d94",
-    "0x1099101190546d60d1929f31b4db72b2d6d4563372fb6c52b7de69bdccff5d94",
-    "0x5f078f29174ad048b653648386f037de8d2700a1a4f14bcc8868f77ce4e59858",
-    "0x5f078f29174ad048b653648386f037de8d2700a1a4f14bcc8868f77ce4e59858",
-    "0x5f078f29174ad048b653648386f037de8d2700a1a4f14bcc8868f77ce4e59858",
     "0xc16893f68760464dfe1156640ab9b1de89b042cab6a8c0924c0f5abe30a58781",
     "0xc16893f68760464dfe1156640ab9b1de89b042cab6a8c0924c0f5abe30a58781",
     "0xc16893f68760464dfe1156640ab9b1de89b042cab6a8c0924c0f5abe30a58781",
@@ -138,16 +113,153 @@
     "0x5842ed932bad61a4a255252f6c743aec555a9a9d1b42d8076f86933d91064caa",
     "0x5842ed932bad61a4a255252f6c743aec555a9a9d1b42d8076f86933d91064caa",
     "0x2acdc7f003eda9d15de3f7f302806b4879d01f73d87d0985152be60c70e7b6f9",
-    "0xead6f623cbcf64b29589c200162665e4763712554ae07b19acf5b78ab9f3b49e"
+    "0x71619ef9bdf83a2b180981c2ed026fef950f9c71ee96f733c3df0aba0831dc06",
+    "0x71619ef9bdf83a2b180981c2ed026fef950f9c71ee96f733c3df0aba0831dc06",
+    "0x71619ef9bdf83a2b180981c2ed026fef950f9c71ee96f733c3df0aba0831dc06",
+    "0xead6f623cbcf64b29589c200162665e4763712554ae07b19acf5b78ab9f3b49e",
+    "0x1bb1c6fab2f5d9df1b2989e44bbef6d1b43e9faf0b1525a986feebd05ca25d93",
+    "0x4dfa482ce709476fbc789d9f3f01a5d3ca8084038f6756ff5ad7387615941398",
+    "0x5f078f29174ad048b653648386f037de8d2700a1a4f14bcc8868f77ce4e59858"
   ],
+  "expiry_recoveries": {
+    "total_usdc": 11605.529832,
+    "total_usdc_raw": "11605529832",
+    "settlements": [
+      {
+        "tx_hash": "0x1731240c48b760ef685641e1f1817c508ab7d908579ab94bffa0c88e3169d7b2",
+        "block": 26423334,
+        "token": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+        "log_index": 579,
+        "kind": "swap",
+        "amount_raw": "126851999607754675",
+        "usdc_raw": "231230513",
+        "operation_id": "0x8119b0ebb1e725e6d7035835d026428899ab89d1efba442741ffb1650f60ef11"
+      },
+      {
+        "tx_hash": "0x1731240c48b760ef685641e1f1817c508ab7d908579ab94bffa0c88e3169d7b2",
+        "block": 26423334,
+        "token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+        "log_index": 547,
+        "kind": "direct",
+        "amount_raw": "1092822113",
+        "usdc_raw": "1092822113"
+      },
+      {
+        "tx_hash": "0x1099101190546d60d1929f31b4db72b2d6d4563372fb6c52b7de69bdccff5d94",
+        "block": 26436377,
+        "token": "0xD533a949740bb3306d119CC777fa900bA034cd52",
+        "log_index": 428,
+        "kind": "swap",
+        "amount_raw": "698046432591382000688",
+        "usdc_raw": "142720156",
+        "operation_id": "0x8119b0ebb1e725e6d7035835d02642882875cb6a4ec0b33fa46283689b2db980"
+      },
+      {
+        "tx_hash": "0x5f078f29174ad048b653648386f037de8d2700a1a4f14bcc8868f77ce4e59858",
+        "block": 26436412,
+        "token": "0xf4c13D631450De6B12a19829E37c8e2826891dC4",
+        "log_index": 1164,
+        "kind": "swap",
+        "amount_raw": "4621660247492638746172",
+        "usdc_raw": "4614086939",
+        "operation_id": "0x8119b0ebb1e725e6d7035835d02642883dd317c4d1cff7a8e5405727e77efa37"
+      },
+      {
+        "tx_hash": "0x5f078f29174ad048b653648386f037de8d2700a1a4f14bcc8868f77ce4e59858",
+        "block": 26436412,
+        "token": "0x18084fbA666a33d37592fA2633fD49a74DD93a88",
+        "log_index": 1186,
+        "kind": "swap",
+        "amount_raw": "30439856650895910",
+        "usdc_raw": "1933995887",
+        "operation_id": "0x8119b0ebb1e725e6d7035835d0264288882988c9e9690efba8d050464a5539ee"
+      },
+      {
+        "tx_hash": "0x5f078f29174ad048b653648386f037de8d2700a1a4f14bcc8868f77ce4e59858",
+        "block": 26436412,
+        "token": "0xC0c17dD08263C16f6b64E772fB9B723Bf1344DdF",
+        "log_index": 1223,
+        "kind": "swap",
+        "amount_raw": "2593448724946140847900",
+        "usdc_raw": "1423562356",
+        "operation_id": "0x8119b0ebb1e725e6d7035835d02642883b9971ae90a10f2373ab364617d5c720"
+      },
+      {
+        "tx_hash": "0x4dfa482ce709476fbc789d9f3f01a5d3ca8084038f6756ff5ad7387615941398",
+        "block": 26436450,
+        "token": "0x40D16FC0246aD3160Ccc09B8D0D3A2cD28aE6C2f",
+        "log_index": 26,
+        "kind": "swap",
+        "amount_raw": "979976833051850260498",
+        "usdc_raw": "978587605",
+        "operation_id": "0x8119b0ebb1e725e6d7035835d02642882b91dc15f99331e58256825dc49dd91b"
+      },
+      {
+        "tx_hash": "0x4dfa482ce709476fbc789d9f3f01a5d3ca8084038f6756ff5ad7387615941398",
+        "block": 26436450,
+        "token": "0x04ACaF8D2865c0714F79da09645C13FD2888977f",
+        "log_index": 46,
+        "kind": "swap",
+        "amount_raw": "2155666480112712681579",
+        "usdc_raw": "412216589",
+        "operation_id": "0x8119b0ebb1e725e6d7035835d0264288a897e596614a917c6dbf6f0b0602d8ce"
+      },
+      {
+        "tx_hash": "0x4dfa482ce709476fbc789d9f3f01a5d3ca8084038f6756ff5ad7387615941398",
+        "block": 26436450,
+        "token": "0x4e3FBD56CD56c3e72c1403e103b45Db9da5B9D2B",
+        "log_index": 65,
+        "kind": "swap",
+        "amount_raw": "267471643593139069421",
+        "usdc_raw": "377193808",
+        "operation_id": "0x8119b0ebb1e725e6d7035835d0264288339d3fd460d100a383b134c0a834630a"
+      },
+      {
+        "tx_hash": "0x1bb1c6fab2f5d9df1b2989e44bbef6d1b43e9faf0b1525a986feebd05ca25d93",
+        "block": 26436504,
+        "token": "0x01791F726B4103694969820be083196cC7c045fF",
+        "log_index": 156,
+        "kind": "swap",
+        "amount_raw": "4853904409897003336281",
+        "usdc_raw": "210525739",
+        "operation_id": "0x8119b0ebb1e725e6d7035835d02642889e6ef6135f025d2f2feb83d5bc2d7567"
+      },
+      {
+        "tx_hash": "0x1bb1c6fab2f5d9df1b2989e44bbef6d1b43e9faf0b1525a986feebd05ca25d93",
+        "block": 26436504,
+        "token": "0x090185f2135308BaD17527004364eBcC2D37e5F6",
+        "log_index": 173,
+        "kind": "swap",
+        "amount_raw": "2987729010621056853238853",
+        "usdc_raw": "188588127",
+        "operation_id": "0x8119b0ebb1e725e6d7035835d0264288f9053c694ec768c9a09d75ff50f9dac2"
+      }
+    ]
+  },
+  "spendle_pending": {
+    "as_of_block": 26531242,
+    "as_of_block_hash": "0xb82eda837cd16c6422139d388e0ff42da77318d3059c9f5fb81452da1e258934",
+    "as_of_timestamp": 1796079599,
+    "token": "0x999999999991E178D52Cd95AFd4b00d066664144",
+    "decimals": 18,
+    "excluded_from_realized_totals": true,
+    "treasury": {
+      "liquid_principal_raw": "0",
+      "cooldown_principal_raw": "371115571686630027751",
+      "upstream_entitlement_raw": "934311014048825828535"
+    },
+    "cooldown_unlock_timestamp": 1796709683,
+    "voter_recipient_balance_raw": "9343110140488258285358",
+    "recovery_reserved_raw": "0"
+  },
   "l2_chains": [
     {
       "chain": "Arbitrum",
-      "usd": 779.67
+      "usd": 785.18
     },
     {
       "chain": "Optimism",
-      "usd": 69.0
+      "usd": 69.49
     }
   ]
 }
