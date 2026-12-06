@@ -1,0 +1,19 @@
+{
+  "root": "0xee0d47605c9a494381eef745af09d6b285d13c30f35b403b2194dd74cf27a1df",
+  "reward": "0xD533a949740bb3306d119CC777fa900bA034cd52",
+  "claims": {
+    "0xF56D660138815fC5d7a06cd0E1630225E788293D": {
+      "cumulative": "147480302902429395484",
+      "proof": [
+        "0xc77dd4479bd038fc33eae8f3fd75f174cd2dcfc9e67b654e06451b28046944e0"
+      ]
+    },
+    "0x9D5Df30F475CEA915b1ed4C0CCa59255C897b61B": {
+      "cumulative": "12956230808914500214406",
+      "proof": [
+        "0x4ba7423572fd78394c483ecc6caa515cb1417b89af40f59eadeec381c1c23c7f"
+      ]
+    }
+  },
+  "epoch": 1796256000
+}
