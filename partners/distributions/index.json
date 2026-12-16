@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T22:03:23+00:00",
+  "updated_at": "2026-12-16T12:02:11+00:00",
   "distributions": [
     {
       "root": "0xc9f650a73e50c5b04c7664f8d70064549f36fef14ed31c6265bf7d59fd31022f",
@@ -652,6 +652,27 @@
       "skipped_chains": [],
       "report_path": "partners/1796860800/report-0x0a026bcef3aafff9fceb7ad843afe55026481d0137a2618a23fb12121da97cb3.json",
       "merkle_path": "partners/1796860800/merkle-0x0a026bcef3aafff9fceb7ad843afe55026481d0137a2618a23fb12121da97cb3.json"
+    },
+    {
+      "root": "0x50cc051761bf6bc9925ff32d70d29feedc4c655d0cd1cb3b3c61f48bc5862545",
+      "epoch": 1796860800,
+      "generated_at": "2026-12-16T12:02:11+00:00",
+      "reward": "0xD533a949740bb3306d119CC777fa900bA034cd52",
+      "new_claim_wei": "925715351912706328496",
+      "source_earned_wei": "3332152097617708903304",
+      "partner_count": 2,
+      "gauge_count": 4,
+      "chains": [
+        1,
+        10,
+        146,
+        252,
+        8453,
+        42161
+      ],
+      "skipped_chains": [],
+      "report_path": "partners/1796860800/report-0x50cc051761bf6bc9925ff32d70d29feedc4c655d0cd1cb3b3c61f48bc5862545.json",
+      "merkle_path": "partners/1796860800/merkle-0x50cc051761bf6bc9925ff32d70d29feedc4c655d0cd1cb3b3c61f48bc5862545.json"
     }
   ]
 }
