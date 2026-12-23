@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "epoch": 1797465600,
+  "generated_at": "2026-12-23T12:01:59+00:00",
+  "root": "0x17067743c34e2d7c92cb5878b1f2af6fcdb69f67a7daa5ffaf0544eb6683e0af",
+  "reward": "0xD533a949740bb3306d119CC777fa900bA034cd52",
+  "total_new_wei": "926154417984894899265",
+  "payouts": {
+    "0x9D5Df30F475CEA915b1ed4C0CCa59255C897b61B": {
+      "cumulative": "18642390399267086394244",
+      "new": "892296233014083140852"
+    },
+    "0xF56D660138815fC5d7a06cd0E1630225E788293D": {
+      "cumulative": "320970682377845504629",
+      "new": "33858184970811758413"
+    }
+  },
+  "breakdown": [
+    {
+      "chain_id": 1,
+      "vault": "0x017ec76d2f32d018cbb0f9ae507d5e5f9bdcee3c",
+      "window_from": 1797804095,
+      "window_to": 1798027283,
+      "protocol_fee_wei": "265451583232430475100",
+      "supply_seconds": "1333686823876241334273792379056",
+      "treasury_bps": 3334,
+      "referrers": {
+        "0x926df14a23be491164dcf93f4c468a50ef659d5b": {
+          "payout": "0x9d5df30f475cea915b1ed4c0cca59255c897b61b",
+          "fee_bps": 10000,
+          "balance_seconds": "1305553786617734099532329042124",
+          "share_wei": "86634689571587198617"
+        }
+      }
+    },
+    {
+      "chain_id": 1,
+      "vault": "0x0f67c05a034fec0183ad74d3be42c8ba27f6c4c4",
+      "window_from": 1797804095,
+      "window_to": 1798027283,
+      "protocol_fee_wei": "1295258755956668293031",
+      "supply_seconds": "3647377236192940573070012980956",
+      "treasury_bps": 3334,
+      "referrers": {}
+    },
+    {
+      "chain_id": 1,
+      "vault": "0x543d3ee7cfa494e8ffcc18364d130c8eed4b90ad",
+      "window_from": 1797804095,
+      "window_to": 1798027283,
+      "protocol_fee_wei": "622912020391471101811",
+      "supply_seconds": "226631684598417205744536745704",
+      "treasury_bps": 3334,
+      "referrers": {}
+    },
+    {
+      "chain_id": 1,
+      "vault": "0x5e1dacdbef6bceba53600d0bce33fd30ee09fa82",
+      "window_from": 1797804095,
+      "window_to": 1798027283,
+      "protocol_fee_wei": "46089648693604664208",
+      "supply_seconds": "36094268938530725758909969476",
+      "treasury_bps": 3334,
+      "referrers": {}
+    },
+    {
+      "chain_id": 1,
+      "vault": "0x7053fa875c478045124ce3ef740a189b6037df91",
+      "window_from": 1797804095,
+      "window_to": 1798027283,
+      "protocol_fee_wei": "3597303540701436562789",
+      "supply_seconds": "623391571021158096123550836",
+      "treasury_bps": 3334,
+      "referrers": {}
+    },
+    {
+      "chain_id": 1,
+      "vault": "0x715aaac9b7c35b88299376147ee7b0c09a0f1b22",
+      "window_from": 1797804095,
+      "window_to": 1798027283,
+      "protocol_fee_wei": "5644748864421138649",
+      "supply_seconds": "6699193810500129652192848228",
+      "treasury_bps": 3334,
+      "referrers": {}
+    },
+    {
+      "chain_id": 1,
+      "vault": "0x76cf876c2a1287fe71cde51a587003a32f8630f0",
+      "window_from": 1797804095,
+      "window_to": 1798027283,
+      "protocol_fee_wei": "168844289496501942103",
+      "supply_seconds": "395957168381079806903950848",
+      "treasury_bps": 3334,
+      "referrers": {}
+    },
+    {
+      "chain_id": 1,
+      "vault": "0x7d3db01a4ac4aa27534d2951e58d59992686ea5c",
+      "window_from": 1797804095,
+      "window_to": 1798027283,
+      "protocol_fee_wei": "679398368406796416815",
+      "supply_seconds": "441334108736271804690429540",
+      "treasury_bps": 3334,
+      "referrers": {
+        "0x98949521ba2401b791f8de32ece6ec22c6cab83e": {
+          "payout": "0xf56d660138815fc5d7a06cd0e1630225e788293d",
+          "fee_bps": 5000,
+          "balance_seconds": "131938355687568136926954504",
+          "share_wei": "33858184970811758413"
+        }
+      }
+    },
+    {
+      "chain_id": 1,
+      "vault": "0xc5f79c63715cc7f3d65818b6b7b585eb5b00aa74",
+      "window_from": 1797804095,
+      "window_to": 1798027283,
+      "protocol_fee_wei": "267993405016126863154",
+      "supply_seconds": "125964643382892951723050432628",
+      "treasury_bps": 3334,
+      "referrers": {}
+    },
+    {
+      "chain_id": 1,
+      "vault": "0xca137e3853eab95541290b372223e7f2ee4c0cfa",
+      "window_from": 1797804095,
+      "window_to": 1798027283,
+      "protocol_fee_wei": "329710282170276129901",
+      "supply_seconds": "187455825623500663222526805468",
+      "treasury_bps": 3334,
+      "referrers": {}
+    },
+    {
+      "chain_id": 1,
+      "vault": "0xde380abfb5a7117b92a868ebe828e560bebd1ecc",
+      "window_from": 1797804095,
+      "window_to": 1798027283,
+      "protocol_fee_wei": "353540002653200384600",
+      "supply_seconds": "239112192339717209527211822928",
+      "treasury_bps": 3334,
+      "referrers": {
+        "0x926df14a23be491164dcf93f4c468a50ef659d5b": {
+          "payout": "0x9d5df30f475cea915b1ed4c0cca59255c897b61b",
+          "fee_bps": 10000,
+          "balance_seconds": "224634529576872924220143140760",
+          "share_wei": "110733480190183957435"
+        }
+      }
+    },
+    {
+      "chain_id": 1,
+      "vault": "0xf980f195a93577dcce48e91e98124d3b71c4a066",
+      "window_from": 1797804095,
+      "window_to": 1798027283,
+      "protocol_fee_wei": "385109561552266942229",
+      "supply_seconds": "137548169896443948681401583864",
+      "treasury_bps": 3334,
+      "referrers": {}
+    },
+    {
+      "chain_id": 1,
+      "vault": "0xfb77f231d8006a5da17503aa3ef38bfd2092453f",
+      "window_from": 1797804095,
+      "window_to": 1798027283,
+      "protocol_fee_wei": "2090684188699358137912",
+      "supply_seconds": "603462321615997081029035820732",
+      "treasury_bps": 3334,
+      "referrers": {
+        "0x926df14a23be491164dcf93f4c468a50ef659d5b": {
+          "payout": "0x9d5df30f475cea915b1ed4c0cca59255c897b61b",
+          "fee_bps": 10000,
+          "balance_seconds": "601638997697497593396213830580",
+          "share_wei": "694928063252311984800"
+        }
+      }
+    }
+  ]
+}
