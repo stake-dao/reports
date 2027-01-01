@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "type": "partner_revenue_sharing",
+  "period": {
+    "month": "2026-12",
+    "start": "2026-12-01T00:00:00+01:00",
+    "end": "2026-12-31T23:59:59+01:00",
+    "timezone": "Europe/Paris"
+  },
+  "generated_at": "2027-01-01T22:02:55.265093+00:00",
+  "reward": "0xD533a949740bb3306d119CC777fa900bA034cd52",
+  "funding_chain_id": 1,
+  "funding_from": "0x9EBBb3d59d53D6aD3FA5464f36c2E84aBb7cf5c1",
+  "funding_to": "0x496D40cA46684Aa09C1BAd853295E48b8E83e073",
+  "valuation": "Historical CRV/USD at each publication or transfer; indicative, not USDC receipts.",
+  "accounting": "Published allocations, not fees earned strictly within the month. Funding is not claims. Neither flow is added to or deducted from treasury receipt totals.",
+  "totals": {
+    "allocations": {
+      "amount_wei": "9707598062927917511789",
+      "usd_value": "1289.58",
+      "count": 9
+    },
+    "funding": {
+      "amount_wei": "8999864812502124844766",
+      "usd_value": "1176.42",
+      "count": 4
+    }
+  },
+  "allocations": [
+    {
+      "root": "0x4b9a80372966194b448f22dc9cbaa3ca6d55f7340563871e1ecaa00857e53bed",
+      "timestamp": 1796212943,
+      "amount_wei": "659829924859036480810",
+      "report_path": "partners/1795651200/report-0x4b9a80372966194b448f22dc9cbaa3ca6d55f7340563871e1ecaa00857e53bed.json",
+      "crv_price_usd": "0.172695978",
+      "usd_value": "113.9499741871978171911611822"
+    },
+    {
+      "root": "0xee0d47605c9a494381eef745af09d6b285d13c30f35b403b2194dd74cf27a1df",
+      "timestamp": 1796594543,
+      "amount_wei": "1213062406084675678636",
+      "report_path": "partners/1796256000/report-0xee0d47605c9a494381eef745af09d6b285d13c30f35b403b2194dd74cf27a1df.json",
+      "crv_price_usd": "0.1287379005",
+      "usd_value": "156.1671073348195720910113437"
+    },
+    {
+      "root": "0x59f6b0db8b937828b2d84877295691f1f536035cc0f22c2846d2063a516bedc7",
+      "timestamp": 1796817719,
+      "amount_wei": "678584670567545705386",
+      "report_path": "partners/1796256000/report-0x59f6b0db8b937828b2d84877295691f1f536035cc0f22c2846d2063a516bedc7.json",
+      "crv_price_usd": "0.127528544",
+      "usd_value": "86.53891501819875746132953798"
+    },
+    {
+      "root": "0x0a026bcef3aafff9fceb7ad843afe55026481d0137a2618a23fb12121da97cb3",
+      "timestamp": 1797199403,
+      "amount_wei": "1639355853291151571141",
+      "report_path": "partners/1796860800/report-0x0a026bcef3aafff9fceb7ad843afe55026481d0137a2618a23fb12121da97cb3.json",
+      "crv_price_usd": "0.1261555145",
+      "usd_value": "206.8137811205317447547762070"
+    },
+    {
+      "root": "0x50cc051761bf6bc9925ff32d70d29feedc4c655d0cd1cb3b3c61f48bc5862545",
+      "timestamp": 1797422531,
+      "amount_wei": "925715351912706328496",
+      "report_path": "partners/1796860800/report-0x50cc051761bf6bc9925ff32d70d29feedc4c655d0cd1cb3b3c61f48bc5862545.json",
+      "crv_price_usd": "0.12111",
+      "usd_value": "112.11338627014786344415056"
+    },
+    {
+      "root": "0xb98e880dc7ef5f591efca8a9ba088c5d3f4014104d0de3f750a29aa673722a46",
+      "timestamp": 1797804203,
+      "amount_wei": "1689839676071703784695",
+      "report_path": "partners/1797465600/report-0xb98e880dc7ef5f591efca8a9ba088c5d3f4014104d0de3f750a29aa673722a46.json",
+      "crv_price_usd": "0.13274305575",
+      "usd_value": "224.3144823293481164892543817"
+    },
+    {
+      "root": "0x17067743c34e2d7c92cb5878b1f2af6fcdb69f67a7daa5ffaf0544eb6683e0af",
+      "timestamp": 1798027319,
+      "amount_wei": "926154417984894899265",
+      "report_path": "partners/1797465600/report-0x17067743c34e2d7c92cb5878b1f2af6fcdb69f67a7daa5ffaf0544eb6683e0af.json",
+      "crv_price_usd": "0.131305405",
+      "usd_value": "121.6090809460459086304250273"
+    },
+    {
+      "root": "0x0638febadde91aa4a1f5f71379fb43338d6b26d6b4d89abe6b31a7efff108b1d",
+      "timestamp": 1798408955,
+      "amount_wei": "1267322511730410396337",
+      "report_path": "partners/1798070400/report-0x0638febadde91aa4a1f5f71379fb43338d6b26d6b4d89abe6b31a7efff108b1d.json",
+      "crv_price_usd": "0.134682765",
+      "usd_value": "170.6865000265966067634130318"
+    },
+    {
+      "root": "0xf7d4c266afb8b09afcb7bc0eba4f2e11d6bcf1a1ca33df29ca1e43eb788b7157",
+      "timestamp": 1798632695,
+      "amount_wei": "707733250425792667023",
+      "report_path": "partners/1798070400/report-0xf7d4c266afb8b09afcb7bc0eba4f2e11d6bcf1a1ca33df29ca1e43eb788b7157.json",
+      "crv_price_usd": "0.1376",
+      "usd_value": "97.3840952585890709823648"
+    }
+  ],
+  "funding": [
+    {
+      "transaction_hash": "0x1a67ce1a02f8971cbe83ae306973ac8f63242518bb59fe596e8b1b4471f31722",
+      "log_index": 1814,
+      "block_number": 26574035,
+      "timestamp": 1796594711,
+      "amount_wei": "1872892330943712159446",
+      "crv_price_usd": "0.1287379005",
+      "usd_value": "241.1122265482446870833992831"
+    },
+    {
+      "transaction_hash": "0x29a12a2c56728ed68529401ec0b801e01b1c7825710df6ec74ada7c7b8b51707",
+      "log_index": 1364,
+      "block_number": 26624217,
+      "timestamp": 1797199571,
+      "amount_wei": "2317940523858697276527",
+      "crv_price_usd": "0.12615456800000002",
+      "usd_value": "292.4187854370876943218507025"
+    },
+    {
+      "transaction_hash": "0xd304999c1b32b22288c8819911045962f57443d1bdbe505e6cf28693ad449cd8",
+      "log_index": 1468,
+      "block_number": 26674468,
+      "timestamp": 1797804359,
+      "amount_wei": "2615555027984410113191",
+      "crv_price_usd": "0.132792351",
+      "usd_value": "347.3257013359206102788090020"
+    },
+    {
+      "transaction_hash": "0xd9b99f3a4da54b838b3f4bd3252838348643bc29f8acb696abc1955b0bbb2ce2",
+      "log_index": 761,
+      "block_number": 26724534,
+      "timestamp": 1798409123,
+      "amount_wei": "2193476929715305295602",
+      "crv_price_usd": "0.134747389",
+      "usd_value": "295.5652891108739019202426832"
+    }
+  ]
+}
